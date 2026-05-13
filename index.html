@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self'; 
+    script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://www.gstatic.com; 
+    style-src 'self' 'unsafe-inline' blob:; 
+    img-src 'self' data: blob: https://*; 
+    connect-src 'self' blob: https://www.gstatic.com https://*;
+    worker-src 'self' blob:;
+    font-src 'self' data:;
+    object-src 'none';
+">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>ANAND G | TACTICAL 3D PORTFOLIO</title>
+
+
+  <script type="module" crossorigin src="/assets/index-xwvV7ZHN.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/vendor-gsap-CRH5OR9Y.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-1qdv689T.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-three-BzWwmJIB.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-bNY7dAuF.css">
+</head>
+
+<body>
+  <canvas id="app-canvas"></canvas>
+
+  <div id="grid-container"></div>
+
+  <div id="intro-ui">
+    <div class="welcome-container">
+      <div class="scan-line"></div>
+      <p class="welcome-sub">AUTHENTICATING OPERATOR...</p>
+      <h1 class="welcome-main">ANAND G</h1>
+      <div class="btn-wrapper">
+        <button class="drop-btn" id="drop-btn">DROP-IN</button>
+      </div>
+      <div class="welcome-footer">SECURE CONNECTION // UID: 814-2024</div>
+    </div>
+  </div>
+
+  <div id="mw-hud">
+    <header class="hud-top">
+      <div class="branding">
+        <span class="brand-sub">OPERATOR DOSSIER</span><br>
+        <span class="brand-main">ANAND G</span>
+      </div>
+      <div class="rank-card">
+        <div class="rank-text">
+          <span class="u-rank-label">OPERATOR RANK</span>
+          <div class="rank-flex">
+            <span class="u-rank-title">RANK</span>
+            <span class="u-rank-value">155</span>
+          </div>
+        </div>
+        <div class="rank-patch"></div>
+      </div>
+    </header>
+
+    <main class="hud-body">
+      <nav class="side-nav-ribbon">
+        <div class="menu-item active">
+          <div class="menu-sq"></div>
+          <span class="menu-text">OVERVIEW</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-sq"></div>
+          <span class="menu-text">ACADEMIC PROJECTS</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-sq"></div>
+          <span class="menu-text">INTERNSHIP PROJECTS</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-sq"></div>
+          <span class="menu-text">ARSENAL (SKILLS)</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-sq"></div>
+          <span class="menu-text">INTEL (CERTIFICATIONS)</span>
+        </div>
+      </nav>
+
+      <div class="tactical-display-wide">
+        <div class="display-grid-bg"></div>
+        <div id="tactical-display-inner">
+        </div>
+      </div>
+    </main>
+
+    <footer class="hud-bottom">
+      <div class="status-bar">
+        <div class="status-item">LATENCY: <span id="latency-val">12 MS</span></div>
+      </div>
+
+      <div id="audio-control">
+        <div class="sound-bars">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+        <span id="mute-text">AUDIO_ON</span>
+      </div>
+    </footer>
+
+  </div> <audio id="bg-music" loop src="/audio/anand_portfolio_bg.mp3"></audio>
+
+  <div class="status-bar">
+    <div class="status-item"><span class="status-dot"></span> STATUS: ACTIVE_DUTY</div>
+    <div class="status-item">LATENCY: <span id="latency-val">12 MS</span></div>
+    <div class="status-id">COORDINATES: 11.0183° N, 76.9665° E</div>
+  </div>
+
+  </div>
+
+</body>
+
+</html>
